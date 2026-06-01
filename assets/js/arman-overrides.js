@@ -129,6 +129,45 @@
     }
   }
 
+  function setAllText(root, label) {
+    const walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT);
+    let node = walker.nextNode();
+    while (node) {
+      if (node.nodeValue.trim()) node.nodeValue = label;
+      node = walker.nextNode();
+    }
+  }
+
+  function normalizeMenu() {
+    const header = document.querySelector(".framer-JX9us");
+    if (!header) return;
+
+    const menuSocialSlots = Array.from(header.querySelectorAll(".framer-1ph6pv8 > *"));
+    const socials = [
+      ["instagram", "https://www.instagram.com/_maverick_295/"],
+      ["linkedin", "https://www.linkedin.com/in/arman-katia/"],
+      ["github", "https://github.com/akayyt786"],
+      ["email", "mailto:akaykatia9@gmail.com"],
+    ];
+
+    menuSocialSlots.forEach((slot, index) => {
+      const config = socials[index];
+      if (!config) return;
+      const [label, href] = config;
+      const link = slot.matches("a[href]") ? slot : slot.querySelector("a[href]");
+      if (link) link.setAttribute("href", href);
+      setAllText(slot, label);
+    });
+
+    const menuLinks = Array.from(header.querySelectorAll("a[href]"));
+    for (const link of menuLinks) {
+      const text = link.textContent.trim().toLowerCase();
+      if (text === "about") link.setAttribute("href", "#about");
+      if (text === "works") link.setAttribute("href", "#works");
+      if (text === "contact") link.setAttribute("href", "mailto:akaykatia9@gmail.com");
+    }
+  }
+
   let lastY = window.scrollY;
   let energy = 0;
   let glassY = 42;
@@ -239,6 +278,7 @@
     walk(document.body);
     rewriteLinks(document);
     convertDuplicateLinkedInToGitHub();
+    normalizeMenu();
     installGlassReveal();
   }
 
@@ -254,6 +294,7 @@
           walk(node);
           rewriteLinks(node);
           convertDuplicateLinkedInToGitHub();
+          normalizeMenu();
         }
       }
     }

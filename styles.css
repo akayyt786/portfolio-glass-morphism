@@ -5397,3 +5397,405 @@ p.framer-text {
 }
 
 
+
+/* Hero microcopy scale-up */
+.framer-LlOuh .framer-17dwbso .framer-text,
+.framer-LlOuh .framer-17dwbso h2.framer-text {
+  font-size: clamp(24px, 1.9vw, 38px) !important;
+  line-height: 1.15em !important;
+  letter-spacing: .02em !important;
+}
+
+.framer-LlOuh .framer-1fsxszk .framer-text,
+.framer-LlOuh .framer-1dqf0nn .framer-text {
+  font-size: clamp(18px, 1.35vw, 28px) !important;
+  line-height: 1.1em !important;
+  letter-spacing: .01em !important;
+}
+
+.framer-LlOuh .framer-uqeewh-container {
+  width: 42px !important;
+  height: 42px !important;
+}
+
+.framer-LlOuh .framer-n5rxdi,
+.framer-LlOuh .framer-73tym4 {
+  width: 18px !important;
+  height: 18px !important;
+}
+
+@media (max-width: 809px) {
+  .framer-LlOuh .framer-17dwbso .framer-text,
+  .framer-LlOuh .framer-17dwbso h2.framer-text {
+    font-size: 22px !important;
+  }
+
+  .framer-LlOuh .framer-1fsxszk .framer-text,
+  .framer-LlOuh .framer-1dqf0nn .framer-text {
+    font-size: 16px !important;
+  }
+}
+
+/* Prevent enlarged hero social labels from clipping */
+.framer-LlOuh .framer-1fsxszk,
+.framer-LlOuh .framer-1dqf0nn,
+.framer-LlOuh .framer-48sq7x-container,
+.framer-LlOuh .framer-zzupf3-container,
+.framer-LlOuh .framer-R175H,
+.framer-LlOuh .framer-1x45734,
+.framer-LlOuh .framer-1ilb708,
+.framer-LlOuh .framer-7udo89,
+.framer-LlOuh .framer-1twvdn7 {
+  height: auto !important;
+  min-height: 34px !important;
+  overflow: visible !important;
+}
+
+.framer-LlOuh .framer-1fsxszk .framer-text,
+.framer-LlOuh .framer-1dqf0nn .framer-text {
+  white-space: nowrap !important;
+  overflow: visible !important;
+}
+
+/* Hero social labels: show one clean label, not Framer's stacked hover duplicate */
+.framer-LlOuh .framer-1fsxszk .framer-R175H,
+.framer-LlOuh .framer-1dqf0nn .framer-R175H,
+.framer-LlOuh .framer-1fsxszk .framer-1x45734,
+.framer-LlOuh .framer-1dqf0nn .framer-1x45734 {
+  height: auto !important;
+  min-height: 0 !important;
+  overflow: visible !important;
+}
+
+.framer-LlOuh .framer-1fsxszk .framer-1ilb708,
+.framer-LlOuh .framer-1dqf0nn .framer-1ilb708 {
+  position: static !important;
+  inset: auto !important;
+  transform: none !important;
+  display: block !important;
+  height: auto !important;
+  min-height: 0 !important;
+  overflow: visible !important;
+}
+
+.framer-LlOuh .framer-1fsxszk .framer-1twvdn7,
+.framer-LlOuh .framer-1dqf0nn .framer-1twvdn7 {
+  display: none !important;
+}
+
+.framer-LlOuh .framer-1fsxszk .framer-7udo89,
+.framer-LlOuh .framer-1dqf0nn .framer-7udo89 {
+  display: block !important;
+  height: auto !important;
+  min-height: 0 !important;
+  overflow: visible !important;
+}
+
+/* Hero bottom row alignment and temporary CTA removal */
+.framer-LlOuh .framer-1g0e35o {
+  display: none !important;
+}
+
+.framer-LlOuh .framer-1kn9q7p {
+  display: grid !important;
+  grid-template-columns: minmax(150px, 1fr) auto minmax(150px, 1fr) !important;
+  align-items: end !important;
+  gap: clamp(18px, 4vw, 72px) !important;
+  width: calc(100% - 48px) !important;
+  left: 24px !important;
+  right: 24px !important;
+  bottom: 28px !important;
+  position: absolute !important;
+  overflow: visible !important;
+  z-index: 45 !important;
+}
+
+.framer-LlOuh .framer-1fsxszk,
+.framer-LlOuh .framer-1fmlpfd,
+.framer-LlOuh .framer-1dqf0nn {
+  position: static !important;
+  width: auto !important;
+  min-width: 0 !important;
+  height: auto !important;
+  overflow: visible !important;
+  transform: none !important;
+}
+
+.framer-LlOuh .framer-1fsxszk {
+  justify-self: start !important;
+  text-align: left !important;
+}
+
+.framer-LlOuh .framer-1fmlpfd {
+  justify-self: center !important;
+  text-align: center !important;
+}
+
+.framer-LlOuh .framer-1dqf0nn {
+  justify-self: end !important;
+  text-align: right !important;
+}
+
+.framer-LlOuh .framer-1fsxszk .framer-text,
+.framer-LlOuh .framer-1dqf0nn .framer-text {
+  font-size: clamp(16px, 1.05vw, 22px) !important;
+  line-height: 1em !important;
+}
+
+.framer-LlOuh .framer-1fmlpfd .framer-text,
+.framer-LlOuh .framer-178a3rm p:first-child {
+  font-size: clamp(18px, 1.35vw, 28px) !important;
+  line-height: 1em !important;
+  white-space: nowrap !important;
+}
+
+@media (max-width: 809px) {
+  .framer-LlOuh .framer-1kn9q7p {
+    grid-template-columns: 1fr !important;
+    justify-items: center !important;
+    gap: 12px !important;
+    bottom: 22px !important;
+  }
+
+  .framer-LlOuh .framer-1fsxszk,
+  .framer-LlOuh .framer-1fmlpfd,
+  .framer-LlOuh .framer-1dqf0nn {
+    justify-self: center !important;
+    text-align: center !important;
+  }
+}
+
+/* Final hero footer row fix: one clean line, no CTA */
+.framer-LlOuh > .framer-1g0e35o,
+.framer-LlOuh .framer-1g0e35o[data-framer-name="Buy Template"] {
+  display: none !important;
+  opacity: 0 !important;
+  pointer-events: none !important;
+  visibility: hidden !important;
+}
+
+.framer-LlOuh .framer-1kn9q7p {
+  position: fixed !important;
+  left: 32px !important;
+  right: 32px !important;
+  bottom: 32px !important;
+  width: auto !important;
+  height: auto !important;
+  display: grid !important;
+  grid-template-columns: minmax(170px, 1fr) minmax(420px, auto) minmax(170px, 1fr) !important;
+  align-items: center !important;
+  justify-content: center !important;
+  gap: clamp(24px, 5vw, 96px) !important;
+  overflow: visible !important;
+  z-index: 999 !important;
+  pointer-events: none !important;
+}
+
+.framer-LlOuh .framer-1kn9q7p > * {
+  position: static !important;
+  inset: auto !important;
+  transform: none !important;
+  width: auto !important;
+  height: auto !important;
+  min-height: 0 !important;
+  overflow: visible !important;
+  opacity: 1 !important;
+}
+
+.framer-LlOuh .framer-1fsxszk,
+.framer-LlOuh .framer-1dqf0nn {
+  pointer-events: auto !important;
+}
+
+.framer-LlOuh .framer-1fsxszk {
+  justify-self: start !important;
+}
+
+.framer-LlOuh .framer-1fmlpfd {
+  justify-self: center !important;
+}
+
+.framer-LlOuh .framer-1dqf0nn {
+  justify-self: end !important;
+}
+
+.framer-LlOuh .framer-1fsxszk .framer-text,
+.framer-LlOuh .framer-1dqf0nn .framer-text,
+.framer-LlOuh .framer-1fmlpfd .framer-text,
+.framer-LlOuh .framer-178a3rm .framer-text {
+  color: var(--ak-cinema-cream, #e8dfc8) !important;
+  opacity: 1 !important;
+  visibility: visible !important;
+  filter: none !important;
+  text-shadow: 0 2px 18px rgba(0, 0, 0, .5) !important;
+  white-space: nowrap !important;
+  overflow: visible !important;
+}
+
+.framer-LlOuh .framer-1fsxszk .framer-text,
+.framer-LlOuh .framer-1dqf0nn .framer-text {
+  font-size: clamp(18px, 1.25vw, 24px) !important;
+  line-height: 1 !important;
+  letter-spacing: .02em !important;
+}
+
+.framer-LlOuh .framer-1fmlpfd .framer-text,
+.framer-LlOuh .framer-178a3rm .framer-text {
+  font-size: clamp(20px, 1.6vw, 32px) !important;
+  line-height: 1 !important;
+  letter-spacing: -.03em !important;
+  text-align: center !important;
+}
+
+@media (max-width: 809px) {
+  .framer-LlOuh .framer-1kn9q7p {
+    left: 18px !important;
+    right: 18px !important;
+    bottom: 22px !important;
+    grid-template-columns: 1fr !important;
+    gap: 12px !important;
+    justify-items: center !important;
+  }
+
+  .framer-LlOuh .framer-1fsxszk,
+  .framer-LlOuh .framer-1fmlpfd,
+  .framer-LlOuh .framer-1dqf0nn {
+    justify-self: center !important;
+    text-align: center !important;
+  }
+
+  .framer-LlOuh .framer-1fmlpfd .framer-text,
+  .framer-LlOuh .framer-178a3rm .framer-text {
+    white-space: normal !important;
+    max-width: 92vw !important;
+  }
+}
+
+/* Nudge hero footer row slightly downward */
+.framer-LlOuh .framer-1kn9q7p {
+  bottom: 18px !important;
+}
+
+@media (max-width: 809px) {
+  .framer-LlOuh .framer-1kn9q7p {
+    bottom: 14px !important;
+  }
+}
+
+/* Move hero footer row further downward */
+.framer-LlOuh .framer-1kn9q7p {
+  bottom: 6px !important;
+}
+
+@media (max-width: 809px) {
+  .framer-LlOuh .framer-1kn9q7p {
+    bottom: 8px !important;
+  }
+}
+
+/* Menu overlay fix: visible Arman cinematic navigation */
+.framer-LlOuh .framer-19kymv2-container {
+  z-index: 3000 !important;
+}
+
+.framer-JX9us.framer-v-1gnozdv,
+.framer-JX9us.framer-v-1qkabm3 {
+  background:
+    radial-gradient(circle at 50% 34%, rgba(232, 223, 200, .26), transparent 38%),
+    linear-gradient(135deg, rgba(17, 22, 15, .94), rgba(31, 40, 25, .9) 46%, rgba(76, 87, 59, .78)) !important;
+  color: var(--ak-cinema-cream, #e8dfc8) !important;
+  min-height: 100vh !important;
+  overflow: hidden !important;
+  backdrop-filter: blur(18px) saturate(.9) !important;
+  -webkit-backdrop-filter: blur(18px) saturate(.9) !important;
+}
+
+.framer-JX9us.framer-v-1gnozdv::before,
+.framer-JX9us.framer-v-1qkabm3::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background-image:
+    repeating-radial-gradient(circle at 20% 20%, rgba(232, 223, 200, .12) 0 1px, transparent 1px 8px),
+    linear-gradient(90deg, rgba(5, 31, 32, .42), transparent 44%, rgba(176, 154, 99, .16));
+  mix-blend-mode: soft-light;
+  opacity: .6;
+  z-index: 0;
+}
+
+.framer-JX9us.framer-v-1gnozdv > *,
+.framer-JX9us.framer-v-1qkabm3 > * {
+  position: relative !important;
+  z-index: 2 !important;
+}
+
+.framer-JX9us.framer-v-1gnozdv .framer-179ac6f,
+.framer-JX9us.framer-v-1qkabm3 .framer-179ac6f,
+.framer-JX9us.framer-v-1gnozdv .framer-vsiio8,
+.framer-JX9us.framer-v-1qkabm3 .framer-vsiio8,
+.framer-JX9us.framer-v-1gnozdv .framer-1ph6pv8,
+.framer-JX9us.framer-v-1qkabm3 .framer-1ph6pv8,
+.framer-JX9us.framer-v-1gnozdv .framer-1ud01xc,
+.framer-JX9us.framer-v-1qkabm3 .framer-1ud01xc {
+  opacity: 1 !important;
+  visibility: visible !important;
+  filter: none !important;
+}
+
+.framer-JX9us.framer-v-1gnozdv .framer-text,
+.framer-JX9us.framer-v-1qkabm3 .framer-text,
+.framer-JX9us.framer-v-1gnozdv a,
+.framer-JX9us.framer-v-1qkabm3 a {
+  color: var(--ak-cinema-cream, #e8dfc8) !important;
+  opacity: 1 !important;
+  visibility: visible !important;
+  -webkit-text-fill-color: currentColor !important;
+  text-shadow: 0 2px 20px rgba(0, 0, 0, .42) !important;
+}
+
+.framer-JX9us.framer-v-1gnozdv .framer-vsiio8 .framer-text,
+.framer-JX9us.framer-v-1qkabm3 .framer-vsiio8 .framer-text {
+  font-size: clamp(42px, 9vw, 132px) !important;
+  line-height: .9 !important;
+  letter-spacing: -.05em !important;
+}
+
+.framer-JX9us.framer-v-1gnozdv .framer-1ph6pv8,
+.framer-JX9us.framer-v-1qkabm3 .framer-1ph6pv8 {
+  gap: clamp(18px, 4vw, 64px) !important;
+}
+
+.framer-JX9us.framer-v-1gnozdv .framer-1ph6pv8 .framer-text,
+.framer-JX9us.framer-v-1qkabm3 .framer-1ph6pv8 .framer-text,
+.framer-JX9us.framer-v-1gnozdv .framer-1ud01xc .framer-text,
+.framer-JX9us.framer-v-1qkabm3 .framer-1ud01xc .framer-text {
+  font-size: clamp(16px, 1.25vw, 22px) !important;
+  line-height: 1 !important;
+  letter-spacing: .02em !important;
+  text-transform: uppercase !important;
+}
+
+.framer-JX9us.framer-v-1gnozdv .framer-1twvdn7,
+.framer-JX9us.framer-v-1qkabm3 .framer-1twvdn7 {
+  display: none !important;
+}
+
+.framer-JX9us.framer-v-1gnozdv .framer-1ilb708,
+.framer-JX9us.framer-v-1qkabm3 .framer-1ilb708,
+.framer-JX9us.framer-v-1gnozdv .framer-7udo89,
+.framer-JX9us.framer-v-1qkabm3 .framer-7udo89 {
+  transform: none !important;
+  height: auto !important;
+  min-height: 0 !important;
+  overflow: visible !important;
+}
+
+/* Hide menu overlay end/copyright line */
+.framer-JX9us.framer-v-1gnozdv .framer-1ud01xc,
+.framer-JX9us.framer-v-1qkabm3 .framer-1ud01xc {
+  display: none !important;
+  opacity: 0 !important;
+  visibility: hidden !important;
+  pointer-events: none !important;
+}
